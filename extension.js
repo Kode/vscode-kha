@@ -862,7 +862,7 @@ async function checkProject(context, rootPath) {
 		preLaunchTask: 'Kha: Build for Krom',
 		internalConsoleOptions: 'openOnSessionStart',
 	});
-	configuration.update('launch', config, false);
+	await configuration.update('launch.configurations', config.configurations, false);
 }
 
 const KhaTaskProvider = {

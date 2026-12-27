@@ -1,3 +1,7 @@
+### 26.12.0
+
+* Fix launch.json writing on project init (by RblSb)
+
 ### 25.8.0
 
 * Use arch-specific Mac binaries when available
